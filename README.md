@@ -6,7 +6,7 @@
 
 A single-line recipe for a five-minute high-protein snack bowl, built from
 everyday fridge, freezer, and pantry ingredients: Greek yogurt, peanut
-butter, honey, frozen berries, granola, and flaky salt.
+butter, honey, cinnamon, frozen berries, granola, and salt.
 
 Warm jammy berries over cool, creamy peanut-butter yogurt give the bowl its
 contrast: warm and cold, sweet and salty, smooth and crunchy, with no cooking

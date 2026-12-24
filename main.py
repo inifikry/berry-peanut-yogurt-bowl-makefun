@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Microwave frozen berries 60s till jammy; spoon over Greek yogurt "
-    "swirled with peanut butter & honey, add granola & flaky salt — "
+    "Microwave frozen berries 60s till jammy; swirl into thick Greek yogurt, "
+    "peanut butter, honey & cinnamon, top granola + salt — "
     "warm-cold, creamy-crunchy, 28g protein in 4 min."
 )
 
